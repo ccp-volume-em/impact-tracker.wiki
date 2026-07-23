@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-23** · 4 poll(s) in history_
+_Last polled: **2026-07-23** · 5 poll(s) in history_
 
 ## Totals
 
@@ -9,9 +9,9 @@ _Last polled: **2026-07-23** · 4 poll(s) in history_
 | GitHub repos | 6 | (=) |
 | GitHub stars | 8 | (=) |
 | GitHub forks | 0 | (=) |
-| Zenodo records | 0 | (=) |
-| Zenodo views | 0 | (=) |
-| Zenodo downloads | 0 | (=) |
+| Zenodo records | 7 | (▲7) |
+| Zenodo views | 319 | (▲319) |
+| Zenodo downloads | 528 | (▲528) |
 | YouTube videos | 0 | (=) |
 | YouTube views | 0 | (=) |
 | YouTube subscribers | 0 | (=) |
@@ -21,11 +21,11 @@ _Last polled: **2026-07-23** · 4 poll(s) in history_
 ```mermaid
 xychart-beta
     title "Impact over time"
-    x-axis [2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23]
-    y-axis "count" 0 --> 9
-    line "GH stars" [8, 8, 8, 8]
-    line "Zenodo downloads" [0, 0, 0, 0]
-    line "YouTube views" [0, 0, 0, 0]
+    x-axis [2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23]
+    y-axis "count" 0 --> 581
+    line "GH stars" [8, 8, 8, 8, 8]
+    line "Zenodo downloads" [0, 0, 0, 0, 528]
+    line "YouTube views" [0, 0, 0, 0, 0]
 ```
 
 ## GitHub repos
@@ -41,7 +41,15 @@ xychart-beta
 
 ## Zenodo records
 
-_No Zenodo records._
+| Record | Views | Unique views | Downloads | Unique downloads | Published |
+|---|---:|---:|---:|---:|---|
+| [From 3D Light to 3D Electron Microscopy - Workshop 4: Image Analysis](https://zenodo.org/records/19257012) | 142 | 126 | 323 | 195 | 2026-03-27 |
+| [A brief introduction to the use of containers for reproducible image analysis](https://zenodo.org/records/19258127) | 63 | 59 | 96 | 77 | 2026-02-24 |
+| [Good Practices for image analysis software (CCP-volumeEM show and tell)](https://zenodo.org/records/20043357) | 44 | 44 | 70 | 67 | 2026-05-05 |
+| [Collaborative Computational Project for Volume Electron Microscopy (CCP-volumeEM](https://zenodo.org/records/21063081) | 58 | 48 | 32 | 27 | 2026-06-30 |
+| [Summary of breakout discussions at the Inaugural CCP-volumeEM meeting](https://zenodo.org/records/20510740) | 2 | 2 | 5 | 3 | 2026-06-02 |
+| [muvis-align: building a registration pipeline for large data & next gen file for](https://zenodo.org/records/20917913) | 10 | 6 | 2 | 2 | 2025-11-24 |
+| [AI OnDemand (AIoD): An extendable, user-friendly framework for segmenting images](https://zenodo.org/records/21509841) | 0 | 0 | 0 | 0 | 2026-07-23 |
 
 ## YouTube videos
 
