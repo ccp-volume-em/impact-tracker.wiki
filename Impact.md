@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-23** · 6 poll(s) in history_
+_Last polled: **2026-07-23** · 7 poll(s) in history_
 
 ## Totals
 
@@ -12,21 +12,9 @@ _Last polled: **2026-07-23** · 6 poll(s) in history_
 | Zenodo records | 7 | (=) |
 | Zenodo views | 319 | (=) |
 | Zenodo downloads | 528 | (=) |
-| YouTube videos | 17 | (▲17) |
-| YouTube views | 720 | (▲720) |
-| YouTube subscribers | 49 | (▲49) |
-
-## Trends (last 12 polls)
-
-```mermaid
-xychart-beta
-    title "Impact over time"
-    x-axis [2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23]
-    y-axis "count" 0 --> 793
-    line "GH stars" [8, 8, 8, 8, 8, 8]
-    line "Zenodo downloads" [0, 0, 0, 0, 528, 528]
-    line "YouTube views" [0, 0, 0, 0, 0, 720]
-```
+| YouTube videos | 17 | (=) |
+| YouTube views | 717 | (▼3) |
+| YouTube subscribers | 49 | (=) |
 
 ## GitHub repos
 
@@ -66,10 +54,10 @@ xychart-beta
 | [Current computational challenges in volumeEM with Michele Darrow](https://www.youtube.com/watch?v=ZrAnLNHHFUk) | 35 | 1 | 0 | 2026-01-09 |
 | [CCP for NMR Crystallography with Jonathan Yates](https://www.youtube.com/watch?v=LIykCqmFviM) | 29 | 3 | 0 | 2026-01-12 |
 | [Our experience with CCP-EM with Sjors Scheres](https://www.youtube.com/watch?v=GgLqM3BewR8) | 23 | 0 | 0 | 2026-01-09 |
-| [Napari software for 3D segmentation with the napari-zelda plugin with Rocco D’An](https://www.youtube.com/watch?v=KWL4aMttIpw) | 16 | 2 | 0 | 2026-07-21 |
 | [Volume EM in the Peripheral Nervous System with Giulia Casal](https://www.youtube.com/watch?v=nqUqxyFwv5k) | 16 | 0 | 0 | 2025-12-15 |
 | [Maintaining open-source software for volume EM with Kimberly Meechan](https://www.youtube.com/watch?v=DbV4hXNzrec) | 15 | 1 | 0 | 2025-12-15 |
 | [What might the future of CCP-volumeEM look like with Martin Jones and Matthew Ha](https://www.youtube.com/watch?v=x2MFa_fiE2Q) | 14 | 0 | 0 | 2026-01-09 |
+| [Napari software for 3D segmentation with the napari-zelda plugin with Rocco D’An](https://www.youtube.com/watch?v=KWL4aMttIpw) | 13 | 2 | 0 | 2026-07-21 |
 | [Data management and analysis for large vEM images with Norman Rzepka](https://www.youtube.com/watch?v=7uz4ouyZ8E0) | 12 | 2 | 0 | 2025-12-15 |
 | [AI OnDemand:An extendable, user-friendly framework for segmenting images at scal](https://www.youtube.com/watch?v=2yWhYc0Ibhw) | 6 | 2 | 0 | 2026-07-23 |
 
