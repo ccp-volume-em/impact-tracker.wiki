@@ -1,20 +1,32 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-23** · 1 poll(s) in history_
+_Last polled: **2026-07-23** · 2 poll(s) in history_
 
 ## Totals
 
 | Metric | Value | Δ vs. previous |
 |---|---:|---:|
-| GitHub repos | 6 | — |
-| GitHub stars | 8 | — |
-| GitHub forks | 0 | — |
-| Zenodo records | 0 | — |
-| Zenodo views | 0 | — |
-| Zenodo downloads | 0 | — |
-| YouTube videos | 0 | — |
-| YouTube views | 0 | — |
-| YouTube subscribers | 0 | — |
+| GitHub repos | 6 | (=) |
+| GitHub stars | 8 | (=) |
+| GitHub forks | 0 | (=) |
+| Zenodo records | 0 | (=) |
+| Zenodo views | 0 | (=) |
+| Zenodo downloads | 0 | (=) |
+| YouTube videos | 0 | (=) |
+| YouTube views | 0 | (=) |
+| YouTube subscribers | 0 | (=) |
+
+## Trends (last 12 polls)
+
+```mermaid
+xychart-beta
+    title "Impact over time"
+    x-axis [2026-07-23, 2026-07-23]
+    y-axis "count" 0 --> 9
+    line "GH stars" [8, 8]
+    line "Zenodo downloads" [0, 0]
+    line "YouTube views" [0, 0]
+```
 
 ## GitHub repos
 
