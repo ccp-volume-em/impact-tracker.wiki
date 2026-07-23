@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-23** · 3 poll(s) in history_
+_Last polled: **2026-07-23** · 4 poll(s) in history_
 
 ## Totals
 
@@ -21,11 +21,11 @@ _Last polled: **2026-07-23** · 3 poll(s) in history_
 ```mermaid
 xychart-beta
     title "Impact over time"
-    x-axis [2026-07-23, 2026-07-23, 2026-07-23]
+    x-axis [2026-07-23, 2026-07-23, 2026-07-23, 2026-07-23]
     y-axis "count" 0 --> 9
-    line "GH stars" [8, 8, 8]
-    line "Zenodo downloads" [0, 0, 0]
-    line "YouTube views" [0, 0, 0]
+    line "GH stars" [8, 8, 8, 8]
+    line "Zenodo downloads" [0, 0, 0, 0]
+    line "YouTube views" [0, 0, 0, 0]
 ```
 
 ## GitHub repos
