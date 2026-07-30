@@ -1,14 +1,14 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-30** · 15 poll(s) in history_
+_Last polled: **2026-07-30** · 16 poll(s) in history_
 
 ## Totals
 
 | Metric | Value | Δ vs. previous |
 |---|---:|---:|
-| GitHub repos | 6 | (=) |
-| GitHub stars | 8 | (=) |
-| GitHub forks | 0 | (=) |
+| GitHub repos | 22 | (▲16) |
+| GitHub stars | 81 | (▲73) |
+| GitHub forks | 19 | (▲19) |
 | Zenodo records | 7 | (=) |
 | Zenodo views | 331 | (=) |
 | Zenodo downloads | 547 | (=) |
@@ -18,16 +18,32 @@ _Last polled: **2026-07-30** · 15 poll(s) in history_
 
 ## GitHub repos
 
-_Aggregate activity across all repos: **729** commits · **+72,676** / **−39,858** lines._
+_Aggregate activity across the ccp-volume-em org: **729** commits · **+72,676** / **−39,858** lines._
 
-| Repo | Stars | Forks | Watchers | Open issues | Last push |
-|---|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 6 | 0 | 6 | 4 | 2026-07-29 |
-| [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 2026-03-14 |
-| [show-and-tell](https://github.com/ccp-volume-em/show-and-tell) | 1 | 0 | 1 | 0 | 2026-04-21 |
-| [guide](https://github.com/ccp-volume-em/guide) | 0 | 0 | 0 | 2 | 2026-07-29 |
-| [omexml_notebooks](https://github.com/ccp-volume-em/omexml_notebooks) | 0 | 0 | 0 | 0 | 2026-03-13 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 2026-07-30 |
+| Repo | Org | Stars | Forks | Watchers | Open issues | Last push |
+|---|---|---:|---:|---:|---:|---|
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | `ccp-volume-em` | 6 | 0 | 6 | 4 | 2026-07-29 |
+| [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | `ccp-volume-em` | 1 | 0 | 1 | 0 | 2026-03-14 |
+| [show-and-tell](https://github.com/ccp-volume-em/show-and-tell) | `ccp-volume-em` | 1 | 0 | 1 | 0 | 2026-04-21 |
+| [guide](https://github.com/ccp-volume-em/guide) | `ccp-volume-em` | 0 | 0 | 0 | 2 | 2026-07-29 |
+| [omexml_notebooks](https://github.com/ccp-volume-em/omexml_notebooks) | `ccp-volume-em` | 0 | 0 | 0 | 0 | 2026-03-13 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | `ccp-volume-em` | 0 | 0 | 0 | 0 | 2026-07-30 |
+| [volume-em/empanada-napari](https://github.com/volume-em/empanada-napari) | `volume-em` | 34 | 16 | 34 | 26 | 2026-07-10 |
+| [volume-em/cem-dataset](https://github.com/volume-em/cem-dataset) | `volume-em` | 30 | 1 | 30 | 1 | 2022-12-30 |
+| [volume-em/empanada](https://github.com/volume-em/empanada) | `volume-em` | 3 | 1 | 3 | 7 | 2023-02-25 |
+| [volume-em/volume-em.github.io](https://github.com/volume-em/volume-em.github.io) | `volume-em` | 2 | 0 | 2 | 1 | 2026-07-24 |
+| [volume-em/empanada-napari-docs](https://github.com/volume-em/empanada-napari-docs) | `volume-em` | 1 | 1 | 1 | 0 | 2026-07-13 |
+| [volume-em/bootstrap2.5d](https://github.com/volume-em/bootstrap2.5d) | `volume-em` | 0 | 0 | 0 | 0 | 2020-11-24 |
+| [volume-em/cell-membrane-virus-interaction](https://github.com/volume-em/cell-membrane-virus-interaction) | `volume-em` | 0 | 0 | 0 | 0 | 2021-10-21 |
+| [volume-em/scikit-image](https://github.com/volume-em/scikit-image) | `volume-em` | 0 | 0 | 0 | 0 | 2022-06-03 |
+| [volume-em/zooniverse-tools](https://github.com/volume-em/zooniverse-tools) | `volume-em` | 0 | 0 | 0 | 0 | 2022-12-13 |
+| [volume-em/BSS-Tracker](https://github.com/volume-em/BSS-Tracker) | `volume-em` | 0 | 0 | 0 | 0 | 2024-03-18 |
+| [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | `other` | 1 | 0 | 0 | 0 | 2026-04-29 |
+| [rosalindfranklininstitute/fiji-mobie](https://github.com/rosalindfranklininstitute/fiji-mobie) | `other` | 1 | 0 | 1 | 0 | 2025-04-30 |
+| [rosalindfranklininstitute/napari-clemreg-empanada](https://github.com/rosalindfranklininstitute/napari-clemreg-empanada) | `other` | 1 | 0 | 0 | 0 | 2025-08-08 |
+| [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | `other` | 0 | 0 | 0 | 0 | 2026-06-11 |
+| [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | `other` | 0 | 0 | 0 | 0 | 2025-09-05 |
+| [rosalindfranklininstitute/volume-segmantics-container](https://github.com/rosalindfranklininstitute/volume-segmantics-container) | `other` | 0 | 0 | 0 | 0 | 2026-04-28 |
 
 ## Zenodo records
 
@@ -69,7 +85,15 @@ _View-weighted content duration: **446.0 h** (views × video length; not actual 
 
 ## Quay.io container images
 
-_No Quay images configured._
+_Total pulls across tracked images: **482**._
+
+| Image | Pulls | Tags | Total size | Last modified |
+|---|---:|---:|---:|---|
+| [rosalindfranklininstitute/volume-segmantics](https://quay.io/repository/rosalindfranklininstitute/volume-segmantics) | 143 | 4 | 0 B | Tue, 28 Apr 2026 09 |
+| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 134 | 3 | 29.92 GB | Tue, 28 Apr 2026 20 |
+| [rosalindfranklininstitute/napari-clemreg-empanada](https://quay.io/repository/rosalindfranklininstitute/napari-clemreg-empanada) | 74 | 2 | 8.02 GB | Fri, 08 Aug 2025 15 |
+| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 72 | 2 | 3.03 GB | Wed, 30 Apr 2025 14 |
+| [rosalindfranklininstitute/imod-container](https://quay.io/repository/rosalindfranklininstitute/imod-container) | 59 | 2 | 879.17 MB | Fri, 05 Sep 2025 11 |
 
 ## Total commits by CCP-volumeEM team members
 
