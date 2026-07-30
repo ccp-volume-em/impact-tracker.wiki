@@ -1,14 +1,14 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-30** · 16 poll(s) in history_
+_Last polled: **2026-07-30** · 17 poll(s) in history_
 
 ## Totals
 
 | Metric | Value | Δ vs. previous |
 |---|---:|---:|
-| GitHub repos | 22 | (▲16) |
-| GitHub stars | 81 | (▲73) |
-| GitHub forks | 19 | (▲19) |
+| GitHub repos | 14 | (▼8) |
+| GitHub stars | 46 | (▼35) |
+| GitHub forks | 17 | (▼2) |
 | Zenodo records | 7 | (=) |
 | Zenodo views | 331 | (=) |
 | Zenodo downloads | 547 | (=) |
@@ -18,32 +18,24 @@ _Last polled: **2026-07-30** · 16 poll(s) in history_
 
 ## GitHub repos
 
-_Aggregate activity across the ccp-volume-em org: **729** commits · **+72,676** / **−39,858** lines._
+_Aggregate activity across the ccp-volume-em org: **760** commits · **+79,791** / **−40,037** lines._
 
-| Repo | Org | Stars | Forks | Watchers | Open issues | Last push |
-|---|---|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | `ccp-volume-em` | 6 | 0 | 6 | 4 | 2026-07-29 |
-| [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | `ccp-volume-em` | 1 | 0 | 1 | 0 | 2026-03-14 |
-| [show-and-tell](https://github.com/ccp-volume-em/show-and-tell) | `ccp-volume-em` | 1 | 0 | 1 | 0 | 2026-04-21 |
-| [guide](https://github.com/ccp-volume-em/guide) | `ccp-volume-em` | 0 | 0 | 0 | 2 | 2026-07-29 |
-| [omexml_notebooks](https://github.com/ccp-volume-em/omexml_notebooks) | `ccp-volume-em` | 0 | 0 | 0 | 0 | 2026-03-13 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | `ccp-volume-em` | 0 | 0 | 0 | 0 | 2026-07-30 |
-| [volume-em/empanada-napari](https://github.com/volume-em/empanada-napari) | `volume-em` | 34 | 16 | 34 | 26 | 2026-07-10 |
-| [volume-em/cem-dataset](https://github.com/volume-em/cem-dataset) | `volume-em` | 30 | 1 | 30 | 1 | 2022-12-30 |
-| [volume-em/empanada](https://github.com/volume-em/empanada) | `volume-em` | 3 | 1 | 3 | 7 | 2023-02-25 |
-| [volume-em/volume-em.github.io](https://github.com/volume-em/volume-em.github.io) | `volume-em` | 2 | 0 | 2 | 1 | 2026-07-24 |
-| [volume-em/empanada-napari-docs](https://github.com/volume-em/empanada-napari-docs) | `volume-em` | 1 | 1 | 1 | 0 | 2026-07-13 |
-| [volume-em/bootstrap2.5d](https://github.com/volume-em/bootstrap2.5d) | `volume-em` | 0 | 0 | 0 | 0 | 2020-11-24 |
-| [volume-em/cell-membrane-virus-interaction](https://github.com/volume-em/cell-membrane-virus-interaction) | `volume-em` | 0 | 0 | 0 | 0 | 2021-10-21 |
-| [volume-em/scikit-image](https://github.com/volume-em/scikit-image) | `volume-em` | 0 | 0 | 0 | 0 | 2022-06-03 |
-| [volume-em/zooniverse-tools](https://github.com/volume-em/zooniverse-tools) | `volume-em` | 0 | 0 | 0 | 0 | 2022-12-13 |
-| [volume-em/BSS-Tracker](https://github.com/volume-em/BSS-Tracker) | `volume-em` | 0 | 0 | 0 | 0 | 2024-03-18 |
-| [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | `other` | 1 | 0 | 0 | 0 | 2026-04-29 |
-| [rosalindfranklininstitute/fiji-mobie](https://github.com/rosalindfranklininstitute/fiji-mobie) | `other` | 1 | 0 | 1 | 0 | 2025-04-30 |
-| [rosalindfranklininstitute/napari-clemreg-empanada](https://github.com/rosalindfranklininstitute/napari-clemreg-empanada) | `other` | 1 | 0 | 0 | 0 | 2025-08-08 |
-| [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | `other` | 0 | 0 | 0 | 0 | 2026-06-11 |
-| [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | `other` | 0 | 0 | 0 | 0 | 2025-09-05 |
-| [rosalindfranklininstitute/volume-segmantics-container](https://github.com/rosalindfranklininstitute/volume-segmantics-container) | `other` | 0 | 0 | 0 | 0 | 2026-04-28 |
+| Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
+|---|---:|---:|---:|---:|---:|---|
+| [volume-em/empanada-napari](https://github.com/volume-em/empanada-napari) | 34 | 16 | 4 | 26 | 2 | 2026-07-10 |
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 6 | 0 | 6 | 4 | 715 | 2026-07-29 |
+| [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 12 | 2026-03-14 |
+| [show-and-tell](https://github.com/ccp-volume-em/show-and-tell) | 1 | 0 | 1 | 0 | 5 | 2026-04-21 |
+| [volume-em/empanada-napari-docs](https://github.com/volume-em/empanada-napari-docs) | 1 | 1 | 1 | 0 | 9 | 2026-07-13 |
+| [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
+| [rosalindfranklininstitute/fiji-mobie](https://github.com/rosalindfranklininstitute/fiji-mobie) | 1 | 0 | 1 | 0 | 5 | 2025-04-30 |
+| [rosalindfranklininstitute/napari-clemreg-empanada](https://github.com/rosalindfranklininstitute/napari-clemreg-empanada) | 1 | 0 | 0 | 0 | 9 | 2025-08-08 |
+| [guide](https://github.com/ccp-volume-em/guide) | 0 | 0 | 0 | 2 | 24 | 2026-07-29 |
+| [omexml_notebooks](https://github.com/ccp-volume-em/omexml_notebooks) | 0 | 0 | 0 | 0 | 1 | 2026-03-13 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 15 | 2026-07-30 |
+| [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-06-11 |
+| [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
+| [rosalindfranklininstitute/volume-segmantics-container](https://github.com/rosalindfranklininstitute/volume-segmantics-container) | 0 | 0 | 0 | 0 | 8 | 2026-04-28 |
 
 ## Zenodo records
 
@@ -97,17 +89,7 @@ _Total pulls across tracked images: **482**._
 
 ## Total commits by CCP-volumeEM team members
 
-_Public commits by CCP-volumeEM team members within the configured scope. Total: **118** (=)._
-
-| Scope | Commits | Δ vs. previous |
-|---|---:|---:|
-| `repo:rosalindfranklininstitute/volume-em-container-documentation` | 46 | (=) |
-| `repo:rosalindfranklininstitute/imod-container` | 22 | (=) |
-| `repo:rosalindfranklininstitute/mib-container` | 17 | (=) |
-| `org:volume-em` | 11 | (=) |
-| `repo:rosalindfranklininstitute/napari-clemreg-empanada` | 9 | (=) |
-| `repo:rosalindfranklininstitute/volume-segmantics-container` | 8 | (=) |
-| `repo:rosalindfranklininstitute/fiji-mobie` | 5 | (=) |
+_Across all repos in this report: **890** (▲890)._
 
 ---
 _Auto-generated by the [impact tracker workflow](../actions). Sources: [GitHub](https://github.com/ccp-volume-em), [Zenodo](https://zenodo.org/communities/ccp-volume-em/), [YouTube](https://www.youtube.com/@CCP-volumeEM)._
