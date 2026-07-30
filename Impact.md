@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-07-30** · 12 poll(s) in history_
+_Last polled: **2026-07-30** · 13 poll(s) in history_
 
 ## Totals
 
@@ -10,15 +10,15 @@ _Last polled: **2026-07-30** · 12 poll(s) in history_
 | GitHub stars | 8 | (=) |
 | GitHub forks | 0 | (=) |
 | Zenodo records | 7 | (=) |
-| Zenodo views | 331 | (▲6) |
-| Zenodo downloads | 547 | (▲12) |
+| Zenodo views | 331 | (=) |
+| Zenodo downloads | 547 | (=) |
 | YouTube videos | 17 | (=) |
-| YouTube views | 766 | (▲15) |
-| YouTube subscribers | 51 | (▲1) |
+| YouTube views | 766 | (=) |
+| YouTube subscribers | 51 | (=) |
 
 ## GitHub repos
 
-_Aggregate activity across all repos: **750** commits · **+76,915** / **−39,911** lines._
+_Aggregate activity across all repos: **729** commits · **+72,676** / **−39,858** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Last push |
 |---|---:|---:|---:|---:|---|
