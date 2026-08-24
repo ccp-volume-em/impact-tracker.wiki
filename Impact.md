@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-08-23** · 49 poll(s) in history_
+_Last polled: **2026-08-24** · 50 poll(s) in history_
 
 ## Totals
 
@@ -16,18 +16,18 @@ _Last polled: **2026-08-23** · 49 poll(s) in history_
 
 ## GitHub repos
 
-_Team activity across all repos below: **959** commits (▲4) · **+85,704** / **−43,316** lines._
+_Team activity across all repos below: **964** commits (▲5) · **+85,725** / **−43,370** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 6 | 0 | 6 | 5 | 761 | 2026-08-22 |
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 6 | 0 | 6 | 4 | 762 | 2026-08-24 |
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [guide](https://github.com/ccp-volume-em/guide) | 0 | 0 | 0 | 2 | 25 | 2026-08-14 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-08-22 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-08-23 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
-| [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-06-11 |
+| [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-08-23 |
+| [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 0 | 0 | 0 | 0 | 15 | 2026-08-23 |
 | [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 12 | 2026-03-14 |
-| [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 0 | 0 | 0 | 0 | 11 | 2026-08-23 |
 | [volume-em/empanada-napari-docs](https://github.com/volume-em/empanada-napari-docs) | 1 | 1 | 1 | 0 | 10 | 2026-08-07 |
 | [rosalindfranklininstitute/napari-clemreg-empanada](https://github.com/rosalindfranklininstitute/napari-clemreg-empanada) | 1 | 0 | 0 | 0 | 9 | 2025-08-08 |
 | [rosalindfranklininstitute/volume-segmantics-container](https://github.com/rosalindfranklininstitute/volume-segmantics-container) | 0 | 0 | 0 | 0 | 8 | 2026-04-28 |
@@ -78,15 +78,15 @@ _View-weighted content duration: **496.2 h** (views × video length; not actual 
 
 ## Quay.io container images
 
-_Total pulls across tracked images: **763**._
+_Total pulls across tracked images: **852**._
 
 | Image | Pulls | Tags | Latest tag size | Last modified |
 |---|---:|---:|---:|---|
-| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 198 | 3 | 8.51 GB | 2026-04-28 |
-| [rosalindfranklininstitute/volume-segmantics](https://quay.io/repository/rosalindfranklininstitute/volume-segmantics) | 185 | 3 | — | 2026-07-17 |
-| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 160 | 2 | 1.52 GB | 2025-04-30 |
-| [rosalindfranklininstitute/napari-clemreg-empanada](https://quay.io/repository/rosalindfranklininstitute/napari-clemreg-empanada) | 137 | 2 | 4.01 GB | 2025-08-08 |
-| [rosalindfranklininstitute/imod-container](https://quay.io/repository/rosalindfranklininstitute/imod-container) | 67 | 2 | 439.58 MB | 2025-09-05 |
+| [rosalindfranklininstitute/volume-segmantics](https://quay.io/repository/rosalindfranklininstitute/volume-segmantics) | 245 | 5 | — | 2026-08-23 |
+| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 206 | 3 | 8.51 GB | 2026-04-28 |
+| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 167 | 2 | 1.52 GB | 2025-04-30 |
+| [rosalindfranklininstitute/napari-clemreg-empanada](https://quay.io/repository/rosalindfranklininstitute/napari-clemreg-empanada) | 144 | 2 | 4.01 GB | 2025-08-08 |
+| [rosalindfranklininstitute/imod-container](https://quay.io/repository/rosalindfranklininstitute/imod-container) | 74 | 2 | 439.58 MB | 2025-09-05 |
 | [ccp-volume-em/ilastik](https://quay.io/repository/ccp-volume-em/ilastik) | 16 | 3 | 5.49 GB | 2026-08-10 |
 
 ---
