@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-09-05** · 62 poll(s) in history_
+_Last polled: **2026-09-06** · 63 poll(s) in history_
 
 ## Totals
 
@@ -8,22 +8,22 @@ _Last polled: **2026-09-05** · 62 poll(s) in history_
 |---|---:|---:|
 | GitHub repos | 15 | (=) |
 | Zenodo records | 9 | (=) |
-| Zenodo views | 410 | (▲2) |
-| Zenodo downloads | 632 | (=) |
+| Zenodo views | 411 | (▲1) |
+| Zenodo downloads | 635 | (▲3) |
 | YouTube videos | 17 | (=) |
-| YouTube views | 851 | (=) |
+| YouTube views | 852 | (▲1) |
 | YouTube subscribers | 54 | (=) |
 
 ## GitHub repos
 
-_Team activity across all repos below: **1,037** commits (=) · **+91,309** / **−45,614** lines._
+_Team activity across all repos below: **1,045** commits (▲8) · **+92,113** / **−46,042** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 8 | 0 | 8 | 4 | 819 | 2026-09-02 |
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 8 | 0 | 8 | 4 | 827 | 2026-09-05 |
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [guide](https://github.com/ccp-volume-em/guide) | 1 | 0 | 1 | 2 | 41 | 2026-09-02 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-04 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-05 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
 | [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-08-25 |
 | [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 0 | 0 | 0 | 0 | 15 | 2026-08-23 |
@@ -38,14 +38,14 @@ _Team activity across all repos below: **1,037** commits (=) · **+91,309** / **
 
 ## Zenodo records
 
-_Estimated data served: **39.53 GB** (downloads × average file size per record)._
+_Estimated data served: **39.80 GB** (downloads × average file size per record)._
 
 | Record | Views | Unique views | Downloads | Unique downloads | Published |
 |---|---:|---:|---:|---:|---|
-| [From 3D Light to 3D Electron Microscopy - Workshop 4: Image Analysis](https://zenodo.org/records/19257012) | 163 | 147 | 363 | 234 | 2026-03-27 |
-| [A brief introduction to the use of containers for reproducible image analysis](https://zenodo.org/records/19258127) | 77 | 73 | 102 | 83 | 2026-02-24 |
-| [Good Practices for image analysis software (CCP-volumeEM show and tell)](https://zenodo.org/records/20043357) | 57 | 57 | 83 | 80 | 2026-05-05 |
-| [Collaborative Computational Project for Volume Electron Microscopy (CCP-volumeEM) - Connecting People, Tools, and Data Across the Volume EM Community (Presented at STEP-UP 2026)](https://zenodo.org/records/21063081) | 76 | 66 | 68 | 61 | 2026-06-30 |
+| [From 3D Light to 3D Electron Microscopy - Workshop 4: Image Analysis](https://zenodo.org/records/19257012) | 163 | 147 | 364 | 235 | 2026-03-27 |
+| [A brief introduction to the use of containers for reproducible image analysis](https://zenodo.org/records/19258127) | 77 | 73 | 103 | 84 | 2026-02-24 |
+| [Good Practices for image analysis software (CCP-volumeEM show and tell)](https://zenodo.org/records/20043357) | 58 | 58 | 83 | 80 | 2026-05-05 |
+| [Collaborative Computational Project for Volume Electron Microscopy (CCP-volumeEM) - Connecting People, Tools, and Data Across the Volume EM Community (Presented at STEP-UP 2026)](https://zenodo.org/records/21063081) | 76 | 66 | 69 | 62 | 2026-06-30 |
 | [AI OnDemand (AIoD): An extendable, user-friendly framework for segmenting images at scale (CCP-volumeEM show and tell)](https://zenodo.org/records/21509841) | 19 | 19 | 6 | 6 | 2026-07-23 |
 | [Summary of breakout discussions at the Inaugural CCP-volumeEM meeting](https://zenodo.org/records/20510740) | 4 | 4 | 6 | 4 | 2026-06-02 |
 | [muvis-align: building a registration pipeline for large data & next gen file format](https://zenodo.org/records/20917913) | 12 | 8 | 2 | 2 | 2025-11-24 |
@@ -54,11 +54,11 @@ _Estimated data served: **39.53 GB** (downloads × average file size per record)
 
 ## YouTube videos
 
-_View-weighted content duration: **510.4 h** (views × video length; not actual watch time)._
+_View-weighted content duration: **511.4 h** (views × video length; not actual watch time)._
 
 | Video | Views | Likes | Comments | Published |
 |---|---:|---:|---:|---|
-| [Good practices for image analysis software with Dr Kimberly Meechan](https://www.youtube.com/watch?v=HHJJZ79KC4Y) | 101 | 5 | 0 | 2026-03-25 |
+| [Good practices for image analysis software with Dr Kimberly Meechan](https://www.youtube.com/watch?v=HHJJZ79KC4Y) | 102 | 5 | 0 | 2026-03-25 |
 | [A brief introduction to the use of containers for reproducible image analysis with Dr Martin Jones](https://www.youtube.com/watch?v=E-piecECQVI) | 96 | 1 | 0 | 2026-03-02 |
 | [Workflow for the 'missing middle' in volume EM with Davi Bock](https://www.youtube.com/watch?v=rrAeExq9N7U) | 91 | 3 | 0 | 2026-01-12 |
 | [OME-Zarr: A next generation file format for FAIR bioimaging data with Chris Barnes](https://www.youtube.com/watch?v=HsqH6RAcJps) | 79 | 1 | 0 | 2026-06-02 |
