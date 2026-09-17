@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-09-17** · 77 poll(s) in history_
+_Last polled: **2026-09-17** · 78 poll(s) in history_
 
 ## Totals
 
@@ -8,15 +8,15 @@ _Last polled: **2026-09-17** · 77 poll(s) in history_
 |---|---:|---:|
 | GitHub repos | 15 | (=) |
 | Zenodo records | 10 | (=) |
-| Zenodo views | 536 | (▲13) |
-| Zenodo downloads | 683 | (▲2) |
-| YouTube videos | 19 | (▲1) |
-| YouTube views | 927 | (▲41) |
-| YouTube subscribers | 55 | (▼1) |
+| Zenodo views | 536 | (=) |
+| Zenodo downloads | 683 | (=) |
+| YouTube videos | 19 | (=) |
+| YouTube views | 927 | (=) |
+| YouTube subscribers | 55 | (=) |
 
 ## GitHub repos
 
-_Team activity across all repos below: **1,058** commits (▲2) · **+92,158** / **−46,724** lines._
+_Team activity across all repos below: **1,058** commits (=) · **+89,758** / **−46,399** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
@@ -24,7 +24,7 @@ _Team activity across all repos below: **1,058** commits (▲2) · **+92,158** /
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [guide](https://github.com/ccp-volume-em/guide) | 1 | 0 | 1 | 2 | 41 | 2026-09-02 |
 | [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 0 | 1 | 0 | 1 | 27 | 2026-09-17 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-16 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-17 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
 | [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-08-25 |
 | [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 12 | 2026-03-14 |
