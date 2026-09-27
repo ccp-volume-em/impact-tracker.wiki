@@ -1,6 +1,6 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-09-26** · 88 poll(s) in history_
+_Last polled: **2026-09-27** · 89 poll(s) in history_
 
 ## Totals
 
@@ -8,15 +8,15 @@ _Last polled: **2026-09-26** · 88 poll(s) in history_
 |---|---:|---:|
 | GitHub repos | 15 | (=) |
 | Zenodo records | 10 | (=) |
-| Zenodo views | 583 | (▲2) |
-| Zenodo downloads | 710 | (▲1) |
+| Zenodo views | 584 | (▲1) |
+| Zenodo downloads | 714 | (▲4) |
 | YouTube videos | 19 | (=) |
-| YouTube views | 1,032 | (▲7) |
+| YouTube views | 1,045 | (▲13) |
 | YouTube subscribers | 61 | (=) |
 
 ## GitHub repos
 
-_Team activity across all repos below: **1,239** commits (▲25) · **+107,601** / **−50,608** lines._
+_Team activity across all repos below: **1,239** commits (=) · **+107,601** / **−50,608** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
@@ -24,7 +24,7 @@ _Team activity across all repos below: **1,239** commits (▲25) · **+107,601**
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [guide](https://github.com/ccp-volume-em/guide) | 1 | 0 | 1 | 1 | 41 | 2026-09-02 |
 | [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 1 | 2 | 1 | 1 | 32 | 2026-09-21 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-25 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-26 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
 | [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-08-25 |
 | [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 12 | 2026-03-14 |
@@ -38,16 +38,16 @@ _Team activity across all repos below: **1,239** commits (▲25) · **+107,601**
 
 ## Zenodo records
 
-_Estimated data served: **48.35 GB** (downloads × average file size per record)._
+_Estimated data served: **48.88 GB** (downloads × average file size per record)._
 
 | Record | Views | Unique views | Downloads | Unique downloads | Published |
 |---|---:|---:|---:|---:|---|
 | [From 3D Light to 3D Electron Microscopy - Workshop 4: Image Analysis](https://zenodo.org/records/19257012) | 185 | 167 | 377 | 247 | 2026-03-27 |
 | [A brief introduction to the use of containers for reproducible image analysis](https://zenodo.org/records/19258127) | 83 | 79 | 109 | 90 | 2026-02-24 |
 | [Good Practices for image analysis software (CCP-volumeEM show and tell)](https://zenodo.org/records/20043357) | 68 | 67 | 92 | 89 | 2026-05-05 |
-| [Collaborative Computational Project for Volume Electron Microscopy (CCP-volumeEM) - Connecting People, Tools, and Data Across the Volume EM Community (Presented at STEP-UP 2026)](https://zenodo.org/records/21063081) | 84 | 73 | 78 | 70 | 2026-06-30 |
+| [Collaborative Computational Project for Volume Electron Microscopy (CCP-volumeEM) - Connecting People, Tools, and Data Across the Volume EM Community (Presented at STEP-UP 2026)](https://zenodo.org/records/21063081) | 84 | 73 | 82 | 74 | 2026-06-30 |
 | [Building Together: Open Tools, AI Segmentation, and Community Infrastructure for Volume EM data analysis (presented at IMC21 in Liverpool, UK)](https://zenodo.org/records/22643394) | 107 | 88 | 31 | 28 | 2026-09-07 |
-| [AI OnDemand (AIoD): An extendable, user-friendly framework for segmenting images at scale (CCP-volumeEM show and tell)](https://zenodo.org/records/21509841) | 27 | 27 | 8 | 8 | 2026-07-23 |
+| [AI OnDemand (AIoD): An extendable, user-friendly framework for segmenting images at scale (CCP-volumeEM show and tell)](https://zenodo.org/records/21509841) | 28 | 28 | 8 | 8 | 2026-07-23 |
 | [Summary of breakout discussions at the Inaugural CCP-volumeEM meeting](https://zenodo.org/records/20510740) | 6 | 6 | 8 | 6 | 2026-06-02 |
 | [muvis-align: building a registration pipeline for large data & next gen file format](https://zenodo.org/records/20917913) | 14 | 10 | 3 | 3 | 2025-11-24 |
 | [2025 CCP-volumeEM Community Meeting Programme](https://zenodo.org/records/21701109) | 5 | 5 | 2 | 2 | 2026-07-30 |
@@ -55,7 +55,7 @@ _Estimated data served: **48.35 GB** (downloads × average file size per record)
 
 ## YouTube videos
 
-_View-weighted content duration: **623.7 h** (views × video length; not actual watch time)._
+_View-weighted content duration: **632.6 h** (views × video length; not actual watch time)._
 
 | Video | Views | Likes | Comments | Published |
 |---|---:|---:|---:|---|
@@ -63,13 +63,13 @@ _View-weighted content duration: **623.7 h** (views × video length; not actual 
 | [OME-Zarr: A next generation file format for FAIR bioimaging data with Chris Barnes](https://www.youtube.com/watch?v=HsqH6RAcJps) | 98 | 2 | 0 | 2026-06-02 |
 | [A brief introduction to the use of containers for reproducible image analysis with Dr Martin Jones](https://www.youtube.com/watch?v=E-piecECQVI) | 97 | 1 | 0 | 2026-03-02 |
 | [Workflow for the 'missing middle' in volume EM with Davi Bock](https://www.youtube.com/watch?v=rrAeExq9N7U) | 93 | 3 | 0 | 2026-01-12 |
-| [AI OnDemand:An extendable, user-friendly framework for segmenting images at scale with Cameron Shand](https://www.youtube.com/watch?v=2yWhYc0Ibhw) | 84 | 5 | 0 | 2026-07-23 |
+| [AI OnDemand:An extendable, user-friendly framework for segmenting images at scale with Cameron Shand](https://www.youtube.com/watch?v=2yWhYc0Ibhw) | 92 | 5 | 0 | 2026-07-23 |
 | [Setting the scene for CCP-volumeEM with Lucy Collinson](https://www.youtube.com/watch?v=MhjnwdK6c8U) | 84 | 2 | 0 | 2025-12-15 |
-| ['empanada: a napari plugin for facile segmentation in EM Images' with Kedar Narayan](https://www.youtube.com/watch?v=wakjVB5Lk3w) | 70 | 3 | 0 | 2025-12-15 |
+| ['empanada: a napari plugin for facile segmentation in EM Images' with Kedar Narayan](https://www.youtube.com/watch?v=wakjVB5Lk3w) | 73 | 3 | 0 | 2025-12-15 |
 | [Napari software for 3D segmentation with the napari-zelda plugin with Rocco D’Antuono](https://www.youtube.com/watch?v=KWL4aMttIpw) | 57 | 3 | 0 | 2026-07-21 |
 | [From 3D Light to 3D Electron Microscopy - Workshop 4: Image Analysis (Martin Jones)](https://www.youtube.com/watch?v=7OJUiS8Eojg) | 56 | 2 | 0 | 2026-09-16 |
 | [Jupyter Notebooks for Shareable Research Outputs with Dr Piper Fowler-Wright](https://www.youtube.com/watch?v=wzh4vfYqUqM) | 56 | 3 | 0 | 2026-05-05 |
-| [CCP-volumeEM CLEM-Reg tutorial - September 2025 (Daniel Krentzel)](https://www.youtube.com/watch?v=LnnKSdaUrjo) | 45 | 0 | 0 | 2026-09-16 |
+| [CCP-volumeEM CLEM-Reg tutorial - September 2025 (Daniel Krentzel)](https://www.youtube.com/watch?v=LnnKSdaUrjo) | 47 | 0 | 0 | 2026-09-16 |
 | [Current computational challenges in volumeEM with Michele Darrow](https://www.youtube.com/watch?v=ZrAnLNHHFUk) | 38 | 1 | 0 | 2026-01-09 |
 | [46 years of CCP4 with Ivo Tews](https://www.youtube.com/watch?v=eEAu75JatOw) | 36 | 0 | 0 | 2026-01-29 |
 | [CCP for NMR Crystallography with Jonathan Yates](https://www.youtube.com/watch?v=LIykCqmFviM) | 31 | 3 | 0 | 2026-01-12 |
@@ -81,13 +81,13 @@ _View-weighted content duration: **623.7 h** (views × video length; not actual 
 
 ## Quay.io container images
 
-_Total pulls across tracked images: **2,335**._
+_Total pulls across tracked images: **2,365**._
 
 | Image | Pulls | Tags | Latest tag size | Last modified |
 |---|---:|---:|---:|---|
-| [ccp-volume-em/ilastik](https://quay.io/repository/ccp-volume-em/ilastik) | 629 | 3 | 5.49 GB | 2026-08-10 |
-| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 626 | 3 | 13.50 GB | 2026-09-09 |
-| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 600 | 2 | 1.52 GB | 2025-04-30 |
+| [ccp-volume-em/ilastik](https://quay.io/repository/ccp-volume-em/ilastik) | 641 | 3 | 5.49 GB | 2026-08-10 |
+| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 635 | 3 | 13.50 GB | 2026-09-09 |
+| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 609 | 2 | 1.52 GB | 2025-04-30 |
 | [rosalindfranklininstitute/volume-segmantics](https://quay.io/repository/rosalindfranklininstitute/volume-segmantics) | 241 | 5 | — | 2026-08-23 |
 | [rosalindfranklininstitute/napari-clemreg-empanada](https://quay.io/repository/rosalindfranklininstitute/napari-clemreg-empanada) | 157 | 2 | 4.01 GB | 2025-08-08 |
 | [rosalindfranklininstitute/imod-container](https://quay.io/repository/rosalindfranklininstitute/imod-container) | 82 | 2 | 439.58 MB | 2025-09-05 |
