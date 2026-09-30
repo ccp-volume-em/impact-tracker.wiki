@@ -1,30 +1,33 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-09-30** · 92 poll(s) in history_
+_Last polled: **2026-09-30** · 93 poll(s) in history_
 
 ## Totals
 
-| Metric | Value | Δ vs. previous |
+| Metric | Value | Δ vs. same time last week (2026-09-23) |
 |---|---:|---:|
 | GitHub repos | 15 | (=) |
 | Zenodo records | 10 | (=) |
-| Zenodo views | 595 | (▲8) |
-| Zenodo downloads | 722 | (▲3) |
+| Zenodo views | 595 | (▲25) |
+| Zenodo downloads | 722 | (▲23) |
 | YouTube videos | 19 | (=) |
-| YouTube views | 1,088 | (▲11) |
-| YouTube subscribers | 61 | (▼1) |
+| YouTube views | 1,088 | (▲88) |
+| YouTube subscribers | 61 | (▲4) |
+
+_Δ compares the latest daily poll with the poll from the same time last week (2026-09-23)._
+
 
 ## GitHub repos
 
-_Team activity across all repos below: **1,295** commits (▲34) · **+110,622** / **−51,479** lines._
+_Team activity across all repos below: **1,302** commits (▲125) vs. same time last week · **+110,830** / **−51,490** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 8 | 0 | 8 | 4 | 1,060 | 2026-09-30 |
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 8 | 0 | 8 | 4 | 1,066 | 2026-09-30 |
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [guide](https://github.com/ccp-volume-em/guide) | 1 | 0 | 1 | 1 | 41 | 2026-09-02 |
 | [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 1 | 2 | 1 | 1 | 32 | 2026-09-21 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 25 | 2026-09-29 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 26 | 2026-09-30 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
 | [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-08-25 |
 | [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 12 | 2026-03-14 |
