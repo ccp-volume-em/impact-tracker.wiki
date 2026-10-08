@@ -1,33 +1,33 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-10-07** · 100 poll(s) in history_
+_Last polled: **2026-10-08** · 101 poll(s) in history_
 
 ## Totals
 
-| Metric | Value | Δ vs. same time last week (2026-09-30) |
+| Metric | Value | Δ vs. same time last week (2026-10-01) |
 |---|---:|---:|
 | GitHub repos | 15 | (=) |
 | Zenodo records | 10 | (=) |
-| Zenodo views | 619 | (▲24) |
-| Zenodo downloads | 747 | (▲25) |
+| Zenodo views | 619 | (▲23) |
+| Zenodo downloads | 747 | (▲24) |
 | YouTube videos | 20 | (▲1) |
-| YouTube views | 1,144 | (▲56) |
-| YouTube subscribers | 62 | (▲1) |
+| YouTube views | 1,155 | (▲57) |
+| YouTube subscribers | 63 | (▲2) |
 
-_Δ compares the latest daily poll with the poll from the same time last week (2026-09-30)._
+_Δ compares the latest daily poll with the poll from the same time last week (2026-10-01)._
 
 
 ## GitHub repos
 
-_Team activity across all repos below: **1,468** commits (▲166) vs. same time last week · **+120,755** / **−61,299** lines._
+_Team activity across all repos below: **1,489** commits (▲185) vs. same time last week · **+121,966** / **−61,718** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 9 | 0 | 9 | 4 | 1,231 | 2026-10-07 |
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 9 | 0 | 9 | 4 | 1,252 | 2026-10-08 |
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [guide](https://github.com/ccp-volume-em/guide) | 1 | 0 | 1 | 1 | 42 | 2026-10-05 |
 | [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 1 | 2 | 1 | 1 | 32 | 2026-09-21 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 26 | 2026-10-06 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 0 | 26 | 2026-10-07 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 22 | 2025-09-05 |
 | [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 17 | 2026-08-25 |
 | [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 12 | 2026-03-14 |
@@ -58,7 +58,7 @@ _Estimated data served: **50.84 GB** (downloads × average file size per record)
 
 ## YouTube videos
 
-_View-weighted content duration: **689.1 h** (views × video length; not actual watch time)._
+_View-weighted content duration: **699.5 h** (views × video length; not actual watch time)._
 
 | Video | Views | Likes | Comments | Published |
 |---|---:|---:|---:|---|
@@ -77,24 +77,24 @@ _View-weighted content duration: **689.1 h** (views × video length; not actual 
 | [46 years of CCP4 with Ivo Tews](https://www.youtube.com/watch?v=eEAu75JatOw) | 36 | 0 | 0 | 2026-01-29 |
 | [CCP for NMR Crystallography with Jonathan Yates](https://www.youtube.com/watch?v=LIykCqmFviM) | 31 | 3 | 0 | 2026-01-12 |
 | [Our experience with CCP-EM with Sjors Scheres](https://www.youtube.com/watch?v=GgLqM3BewR8) | 28 | 0 | 0 | 2026-01-09 |
+| [empanada: what’s cool, what’s new and what’s next with Kedar Narayan](https://www.youtube.com/watch?v=Wch2TrM3lus) | 17 | 1 | 0 | 2026-10-06 |
 | [What might the future of CCP-volumeEM look like with Martin Jones and Matthew Hartley](https://www.youtube.com/watch?v=x2MFa_fiE2Q) | 17 | 0 | 0 | 2026-01-09 |
 | [Maintaining open-source software for volume EM with Kimberly Meechan](https://www.youtube.com/watch?v=DbV4hXNzrec) | 16 | 1 | 0 | 2025-12-15 |
 | [Volume EM in the Peripheral Nervous System with Giulia Casal](https://www.youtube.com/watch?v=nqUqxyFwv5k) | 16 | 0 | 0 | 2025-12-15 |
 | [Data management and analysis for large vEM images with Norman Rzepka](https://www.youtube.com/watch?v=7uz4ouyZ8E0) | 13 | 2 | 0 | 2025-12-15 |
-| [empanada: what’s cool, what’s new and what’s next with Kedar Narayan](https://www.youtube.com/watch?v=Wch2TrM3lus) | 6 | 1 | 0 | 2026-10-06 |
 
 ## Quay.io container images
 
-_Total pulls across tracked images: **2,306**._
+_Total pulls across tracked images: **2,358**._
 
 | Image | Pulls | Tags | Latest tag size | Last modified |
 |---|---:|---:|---:|---|
 | [ccp-volume-em/ilastik](https://quay.io/repository/ccp-volume-em/ilastik) | 641 | 3 | 5.49 GB | 2026-08-10 |
-| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 610 | 2 | 1.52 GB | 2025-04-30 |
-| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 607 | 3 | 13.50 GB | 2026-09-09 |
-| [rosalindfranklininstitute/volume-segmantics](https://quay.io/repository/rosalindfranklininstitute/volume-segmantics) | 215 | 5 | — | 2026-08-23 |
-| [rosalindfranklininstitute/napari-clemreg-empanada](https://quay.io/repository/rosalindfranklininstitute/napari-clemreg-empanada) | 154 | 2 | 4.01 GB | 2025-08-08 |
-| [rosalindfranklininstitute/imod-container](https://quay.io/repository/rosalindfranklininstitute/imod-container) | 79 | 2 | 439.58 MB | 2025-09-05 |
+| [rosalindfranklininstitute/fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) | 625 | 2 | 1.52 GB | 2025-04-30 |
+| [rosalindfranklininstitute/mib-container](https://quay.io/repository/rosalindfranklininstitute/mib-container) | 616 | 3 | 13.50 GB | 2026-09-09 |
+| [rosalindfranklininstitute/volume-segmantics](https://quay.io/repository/rosalindfranklininstitute/volume-segmantics) | 219 | 5 | — | 2026-08-23 |
+| [rosalindfranklininstitute/napari-clemreg-empanada](https://quay.io/repository/rosalindfranklininstitute/napari-clemreg-empanada) | 169 | 2 | 4.01 GB | 2025-08-08 |
+| [rosalindfranklininstitute/imod-container](https://quay.io/repository/rosalindfranklininstitute/imod-container) | 88 | 2 | 439.58 MB | 2025-09-05 |
 
 ---
 _Auto-generated by the [impact tracker workflow](../actions). Sources: [GitHub](https://github.com/ccp-volume-em), [Zenodo](https://zenodo.org/communities/ccp-volume-em/), [YouTube](https://www.youtube.com/@CCP-volumeEM)._
