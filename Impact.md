@@ -1,42 +1,42 @@
 # CCP-volumeEM Impact
 
-_Last polled: **2026-10-31** · 125 poll(s) in history_
+_Last polled: **2026-11-01** · 126 poll(s) in history_
 
 ## Totals
 
-| Metric | Value | Δ vs. same time last week (2026-10-24) |
+| Metric | Value | Δ vs. same time last week (2026-10-25) |
 |---|---:|---:|
 | GitHub repos | 20 | (▲4) |
 | Zenodo records | 10 | (=) |
-| Zenodo views | 700 | (▲33) |
-| Zenodo downloads | 809 | (▲29) |
+| Zenodo views | 704 | (▲26) |
+| Zenodo downloads | 810 | (▲28) |
 | YouTube videos | 20 | (=) |
-| YouTube views | 1,286 | (▲29) |
+| YouTube views | 1,286 | (▲28) |
 | YouTube subscribers | 70 | (=) |
 
-_Δ compares the latest daily poll with the poll from the same time last week (2026-10-24)._
+_Δ compares the latest daily poll with the poll from the same time last week (2026-10-25)._
 
 
 ## GitHub repos
 
-_Team activity across all repos below: **1,877** commits (▲209) vs. same time last week · **+147,950** / **−76,116** lines._
+_Team activity across all repos below: **1,885** commits (▲204) vs. same time last week · **+148,337** / **−76,230** lines._
 
 | Repo | Stars | Forks | Watchers | Open issues | Team commits | Last push |
 |---|---:|---:|---:|---:|---:|---|
-| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 9 | 0 | 9 | 2 | 1,468 | 2026-10-29 |
+| [muvis-align](https://github.com/ccp-volume-em/muvis-align) | 9 | 0 | 9 | 4 | 1,476 | 2026-11-01 |
 | [vem-project-template](https://github.com/ccp-volume-em/vem-project-template) | 0 | 0 | 0 | 1 | 122 | 2026-10-30 |
 | [guide](https://github.com/ccp-volume-em/guide) | 1 | 0 | 1 | 0 | 48 | 2026-10-25 |
 | [rosalindfranklininstitute/volume-em-container-documentation](https://github.com/rosalindfranklininstitute/volume-em-container-documentation) | 1 | 0 | 0 | 0 | 46 | 2026-04-29 |
 | [rosalindfranklininstitute/imod-container](https://github.com/rosalindfranklininstitute/imod-container) | 0 | 0 | 0 | 0 | 34 | 2026-10-29 |
 | [embo-volume-microscopy-2026](https://github.com/ccp-volume-em/embo-volume-microscopy-2026) | 1 | 2 | 1 | 1 | 32 | 2026-09-21 |
-| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 1 | 29 | 2026-10-30 |
+| [impact-tracker](https://github.com/ccp-volume-em/impact-tracker) | 0 | 0 | 0 | 1 | 29 | 2026-10-31 |
 | [unstitched-tiles-storage](https://github.com/ccp-volume-em/unstitched-tiles-storage) | 1 | 0 | 1 | 0 | 23 | 2026-10-31 |
 | [rosalindfranklininstitute/mib-container](https://github.com/rosalindfranklininstitute/mib-container) | 0 | 0 | 0 | 0 | 20 | 2026-10-30 |
 | [rosalindfranklininstitute/napari-clemreg-empanada](https://github.com/rosalindfranklininstitute/napari-clemreg-empanada) | 1 | 0 | 0 | 0 | 16 | 2026-10-29 |
 | [volume-em/empanada-napari-docs](https://github.com/volume-em/empanada-napari-docs) | 1 | 1 | 1 | 1 | 11 | 2026-10-08 |
 | [rosalindfranklininstitute/fiji-mobie](https://github.com/rosalindfranklininstitute/fiji-mobie) | 1 | 0 | 1 | 0 | 9 | 2026-10-29 |
 | [rosalindfranklininstitute/volume-segmantics-container](https://github.com/rosalindfranklininstitute/volume-segmantics-container) | 0 | 0 | 0 | 0 | 8 | 2026-04-28 |
-| [volume-em/empanada-napari](https://github.com/volume-em/empanada-napari) | 38 | 20 | 4 | 35 | 5 | 2026-10-30 |
+| [volume-em/empanada-napari](https://github.com/volume-em/empanada-napari) | 38 | 19 | 4 | 35 | 5 | 2026-10-30 |
 | [show-and-tell](https://github.com/ccp-volume-em/show-and-tell) | 2 | 0 | 2 | 0 | 5 | 2026-04-21 |
 | [omexml_notebooks](https://github.com/ccp-volume-em/omexml_notebooks) | 0 | 0 | 0 | 0 | 1 | 2026-03-13 |
 | [empanada-napari](https://github.com/ccp-volume-em/empanada-napari) | 0 | 0 | 0 | 0 | 0 | 2026-10-22 |
@@ -52,12 +52,12 @@ _Estimated data served: **55.88 GB** (downloads × average file size per record)
 |---|---:|---:|---:|---:|---|
 | [From 3D Light to 3D Electron Microscopy - Workshop 4: Image Analysis](https://zenodo.org/records/19257012) | 203 | 183 | 403 | 273 | 2026-03-27 |
 | [A brief introduction to the use of containers for reproducible image analysis](https://zenodo.org/records/19258127) | 88 | 84 | 115 | 96 | 2026-02-24 |
-| [Good Practices for image analysis software (CCP-volumeEM show and tell)](https://zenodo.org/records/20043357) | 75 | 74 | 113 | 109 | 2026-05-05 |
+| [Good Practices for image analysis software (CCP-volumeEM show and tell)](https://zenodo.org/records/20043357) | 76 | 75 | 113 | 109 | 2026-05-05 |
 | [Collaborative Computational Project for Volume Electron Microscopy (CCP-volumeEM) - Connecting People, Tools, and Data Across the Volume EM Community (Presented at STEP-UP 2026)](https://zenodo.org/records/21063081) | 101 | 90 | 100 | 92 | 2026-06-30 |
-| [Building Together: Open Tools, AI Segmentation, and Community Infrastructure for Volume EM data analysis (presented at IMC21 in Liverpool, UK)](https://zenodo.org/records/22643394) | 136 | 115 | 42 | 39 | 2026-09-07 |
+| [Building Together: Open Tools, AI Segmentation, and Community Infrastructure for Volume EM data analysis (presented at IMC21 in Liverpool, UK)](https://zenodo.org/records/22643394) | 139 | 117 | 42 | 39 | 2026-09-07 |
 | [AI OnDemand (AIoD): An extendable, user-friendly framework for segmenting images at scale (CCP-volumeEM show and tell)](https://zenodo.org/records/21509841) | 36 | 35 | 15 | 15 | 2026-07-23 |
 | [Summary of breakout discussions at the Inaugural CCP-volumeEM meeting](https://zenodo.org/records/20510740) | 14 | 14 | 9 | 7 | 2026-06-02 |
-| [muvis-align: building a registration pipeline for large data & next gen file format](https://zenodo.org/records/20917913) | 23 | 19 | 5 | 5 | 2025-11-24 |
+| [muvis-align: building a registration pipeline for large data & next gen file format](https://zenodo.org/records/20917913) | 23 | 19 | 6 | 6 | 2025-11-24 |
 | [Summary of The Inaugural CCP-volumeEM meeting: Towards a collaborative computational community for volume EM](https://zenodo.org/records/21700975) | 13 | 13 | 4 | 4 | 2026-07-30 |
 | [2025 CCP-volumeEM Community Meeting Programme](https://zenodo.org/records/21701109) | 11 | 11 | 3 | 3 | 2026-07-30 |
 
